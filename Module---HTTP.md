@@ -4,7 +4,7 @@ var jsoniverFS = require("jsonivers").http;
 This module provide utilities to get and send JSON data by HTTP request.
 *Only get for yet.*
 
-## get( *{string}* url, *{function}* callback) → *{void}*
+### get( *{string}* url, *{function}* callback) → *{void}*
 This method get a JSON file from an HTTP resource URL and return the data to JavaScript object.
 The callback take two parameters : the *error* object and an object representing the read *data*.
 
