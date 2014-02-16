@@ -15,3 +15,13 @@ jsonivers.http.get('http://domain.net/path/to/file.json', function(err, data){
     process(data);
 });
 ```
+
+### getSync( *{string}* url ) → *{object}*
+This method get synchronously a JSON file from an HTTP resource URL and return the data to JavaScript object.
+Can throw error if fail.
+
+```javascript
+var jsonivers = require('jsonivers');
+jsonivers.http.get('http://domain.net/path/to/file.json');
+process(data);
+```
