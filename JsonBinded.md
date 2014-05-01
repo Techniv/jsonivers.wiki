@@ -1,3 +1,4 @@
+# JsonBind
 The JsonBind object provide an object like a literal basic object but with internal binding system to a data source (FS, HTTP, other).
 
 ```javascript
@@ -11,3 +12,10 @@ an empty JsonBind or load the data from the source.
 
 The second parameter is an instance of JsonAdapter.
 
+## Methods
+
+### _get( {function} callback ) -> {void}
+This method load data from the datasource. The callback take an error object in argument.
+
+### _save( {function} callback ) -> {void}
+This method save data to the datasource. The callback take an error object in argument.
