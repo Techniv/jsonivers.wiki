@@ -20,6 +20,21 @@ This method load data from the datasource. The callback take an error object in 
 ### _save( {function} callback ) -> {void}
 This method save data to the datasource. The callback take an error object in argument.
 
+## Exemple
+
+```javascript
+var JsonBind = require("jsonivers").JsonBind;
+
+var bind = new JsonBind({}, new JsonBind.FSAdapter({path: "./path/of/file"});
+bind._get(function(err){
+  if(err) throw err;
+  
+  for(var k in this){
+    // processing...
+  }
+});
+```
+
 # JsonAdapter
 An adapter is an object what provide the binding methods with the data source. An adapter may provide two methods:
 
