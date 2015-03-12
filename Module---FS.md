@@ -47,3 +47,16 @@ var jsonivers = require('jsonivers');
 var data = {foo:"bar", some:"other"};
 jsonivers.fs.writeJsonFileSync('./path/to/file.json', data);
 ```
+
+### writeHumanJsonFile(*{string}* filePath, *{object}* data, *{function}* callback) → *{void}*
+This method serialize an object to human readable JSON and write it on filesystem asynchronously.
+That take longer than non human readable method. 
+The callback take an error object in parameter.
+
+```javascript
+var jsonivers = require('jsonivers');
+var data = {foo:"bar", some:"other"};
+jsonivers.fs.writeHumanJsonFile('./path/to/file.json', data, function(err){
+	if(err) throw err;
+});
+```
